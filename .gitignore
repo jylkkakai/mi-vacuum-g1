@@ -1,0 +1,11 @@
+# Personal data: device token, IP, MAC (copy vacuum_config.example.json instead)
+vacuum_config.json
+# Local logs and debug dumps
+vacuum.log
+map_probe.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/

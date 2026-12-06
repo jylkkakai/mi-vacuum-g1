@@ -1,0 +1,2 @@
+# Store text files with LF line endings so they work as-is on Linux/macOS.
+* text=auto eol=lf

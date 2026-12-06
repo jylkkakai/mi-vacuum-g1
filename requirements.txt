@@ -1,0 +1,10 @@
+requests>=2.31
+# python-miio 0.5.12 depends on netifaces, which needs a C compiler on Windows.
+# Install it with:  pip install netifaces-plus  &&  pip install python-miio==0.5.12 --no-deps
+# and then the remaining dependencies below.
+netifaces-plus>=0.12
+python-miio==0.5.12
+click
+construct>=2.10,<3
+cryptography
+pycryptodome
